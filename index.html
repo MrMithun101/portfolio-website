@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mithun Selvananthan | SWE Portfolio</title>
+    <meta
+      name="description"
+      content="Recruiter-focused software engineering portfolio for Mithun Selvananthan, a McMaster Automation Systems Engineering student targeting Summer 2026 internships."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero" id="top">
+        <nav class="topbar">
+          <a class="wordmark" href="#top">Mithun Selvananthan</a>
+          <div class="topbar-links">
+            <a href="#projects">Projects</a>
+            <a href="#thinking">Engineering Thinking</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Summer 2026 Internship Candidate</p>
+            <h1>
+              Software engineer with a
+              <span>systems-first backend lens.</span>
+            </h1>
+            <p class="hero-text">
+              Third-year Automation Systems Engineering student at McMaster
+              building backend-heavy products across AI, computer vision,
+              real-time systems, Swift, and data-backed web applications.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#contact">View Resume</a>
+              <a class="button button-secondary" href="#projects">See Projects</a>
+            </div>
+
+            <ul class="skill-row" aria-label="Core technologies">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>PostgreSQL</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Swift</li>
+            </ul>
+          </div>
+
+          <aside class="hero-proof">
+            <p class="proof-label">Why interview me</p>
+            <ul class="proof-list">
+              <li>2x category winner at GDG Mac-A-Thon 2026</li>
+              <li>Built assistive software using CV, voice agents, and haptics</li>
+              <li>Designed a donation flow that reaches value in under 30 seconds</li>
+              <li>Comfortable working across product, backend, and system design</li>
+            </ul>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="signal-strip" aria-label="Recruiter summary">
+          <p>Backend-focused builder</p>
+          <p>Full-stack and real-time systems</p>
+          <p>Hackathon-winning execution</p>
+          <p>Systems thinking from Automation Engineering</p>
+        </section>
+
+        <section class="section" id="projects">
+          <div class="section-heading">
+            <p class="eyebrow">Selected Projects</p>
+            <h2>Proof of execution, not just polished demos.</h2>
+            <p>
+              These are the projects most likely to matter to a recruiter or
+              hiring manager evaluating software engineering internship fit.
+            </p>
+          </div>
+
+          <article class="project-card">
+            <div class="project-header">
+              <div>
+                <p class="project-kicker">Accessibility • Computer Vision • AI</p>
+                <h3>BlindSpot</h3>
+              </div>
+              <span class="project-badge">Team of 4 • 2x Winner</span>
+            </div>
+
+            <p class="project-summary">
+              An accessibility-focused navigation system that uses computer
+              vision, AI voice agents, haptics, and environmental context to
+              help visually impaired users navigate urban environments.
+            </p>
+
+            <div class="project-toggle" role="tablist" aria-label="BlindSpot views">
+              <button class="toggle-button active" data-target="blindspot-overview">
+                Product Overview
+              </button>
+              <button class="toggle-button" data-target="blindspot-owned">
+                What I Owned
+              </button>
+              <button class="toggle-button" data-target="blindspot-architecture">
+                Technical Architecture
+              </button>
+            </div>
+
+            <div class="toggle-panels">
+              <div class="toggle-panel active" id="blindspot-overview">
+                <dl class="project-grid">
+                  <div>
+                    <dt>Problem</dt>
+                    <dd>
+                      Urban navigation is noisy, fast-moving, and hard to
+                      interpret without reliable environmental cues.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Technical Depth</dt>
+                    <dd>
+                      Computer vision pipelines, multimodal feedback,
+                      latency-aware orchestration, and API-driven system
+                      integration.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Outcome</dt>
+                    <dd>
+                      Won 2 categories at GDG Mac-A-Thon 2026 and demonstrated
+                      a strong accessibility use case under hackathon time
+                      constraints.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="toggle-panel" id="blindspot-owned">
+                <dl class="project-grid">
+                  <div>
+                    <dt>My Role</dt>
+                    <dd>
+                      Replace this with your exact ownership, such as backend
+                      integration, orchestration logic, API design, or system
+                      behavior for time-sensitive prompts.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Why This Matters</dt>
+                    <dd>
+                      Recruiters need to separate team achievement from your
+                      individual contribution quickly. Specific ownership is one
+                      of the highest-signal details on the page.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Recommended Edit</dt>
+                    <dd>
+                      Use verbs like designed, implemented, integrated,
+                      debugged, and optimized. Avoid helped with.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="toggle-panel" id="blindspot-architecture">
+                <div class="architecture-card">
+                  <div class="architecture-flow">
+                    <span>Camera + Context</span>
+                    <span>Perception Layer</span>
+                    <span>Decision Engine</span>
+                    <span>Voice + Haptics</span>
+                  </div>
+                  <p>
+                    Show the path from input to guidance. The diagram matters
+                    because it proves you think in systems, not just features.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <ul class="stack-list">
+                <li>Python</li>
+                <li>Computer Vision</li>
+                <li>AI Voice Agents</li>
+                <li>Haptics</li>
+                <li>APIs</li>
+              </ul>
+              <div class="project-links">
+                <a href="#blindspot-case-study">Case Study</a>
+                <a href="#contact">Demo / GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <div>
+                <p class="project-kicker">Swift • Real-Time Data • Product Systems</p>
+                <h3>Flourish</h3>
+              </div>
+              <span class="project-badge">Instant Donation Flow</span>
+            </div>
+
+            <p class="project-summary">
+              A donation platform that turns grocery store visits into instant
+              community impact through an Apple App Clip, a live dashboard, and
+              a shared data layer syncing donor and coordinator views.
+            </p>
+
+            <div class="project-toggle" role="tablist" aria-label="Flourish views">
+              <button class="toggle-button active" data-target="flourish-overview">
+                Product Overview
+              </button>
+              <button class="toggle-button" data-target="flourish-owned">
+                What I Owned
+              </button>
+              <button class="toggle-button" data-target="flourish-architecture">
+                Technical Architecture
+              </button>
+            </div>
+
+            <div class="toggle-panels">
+              <div class="toggle-panel active" id="flourish-overview">
+                <dl class="project-grid">
+                  <div>
+                    <dt>Problem</dt>
+                    <dd>
+                      Donation flows lose users quickly when the interaction is
+                      slow, unclear, or disconnected from visible impact.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Technical Depth</dt>
+                    <dd>
+                      Swift App Clip constraints, shared backend data,
+                      real-time updates, dashboard analytics, and AI-assisted
+                      operational insights.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Outcome</dt>
+                    <dd>
+                      Donors can scan, understand impact, and contribute in
+                      under 30 seconds while coordinators monitor activity from
+                      the same data layer.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="toggle-panel" id="flourish-owned">
+                <dl class="project-grid">
+                  <div>
+                    <dt>My Role</dt>
+                    <dd>
+                      Replace this with the exact work you handled: App Clip
+                      implementation, backend syncing, dashboard logic, data
+                      modeling, analytics, or AI insight tooling.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Why This Stands Out</dt>
+                    <dd>
+                      This project shows product sense and engineering judgment:
+                      time-to-value, data consistency, and operational visibility
+                      in one system.
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Recommended Edit</dt>
+                    <dd>
+                      Add one concrete engineering decision, such as how you
+                      kept dashboard state aligned with donor actions.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="toggle-panel" id="flourish-architecture">
+                <div class="architecture-card">
+                  <div class="architecture-flow">
+                    <span>QR + App Clip</span>
+                    <span>Donation API</span>
+                    <span>Shared Memory Layer</span>
+                    <span>Dashboard + AI Analyst</span>
+                  </div>
+                  <p>
+                    Lead with the shared data model. It immediately signals
+                    backend ownership and system-level thinking.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <ul class="stack-list">
+                <li>Swift</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Backboard</li>
+                <li>Real-Time Sync</li>
+              </ul>
+              <div class="project-links">
+                <a href="#flourish-case-study">Case Study</a>
+                <a href="#contact">Demo / GitHub</a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="section case-study-section" id="blindspot-case-study">
+          <div class="section-heading">
+            <p class="eyebrow">Case Study</p>
+            <h2>BlindSpot: navigating constraints in real time.</h2>
+          </div>
+
+          <div class="case-study-grid">
+            <div class="case-card">
+              <h3>Overview</h3>
+              <p>
+                BlindSpot is an assistive navigation system designed to help
+                visually impaired users interpret and move through urban spaces
+                using computer vision, AI voice guidance, and haptic feedback.
+              </p>
+            </div>
+            <div class="case-card">
+              <h3>Constraints</h3>
+              <p>
+                Guidance must be fast, understandable without visual attention,
+                and reliable enough to avoid overwhelming the user with noisy
+                outputs.
+              </p>
+            </div>
+            <div class="case-card">
+              <h3>Engineering Decisions</h3>
+              <p>
+                Call out latency tradeoffs, event timing, how signal quality was
+                handled, and why your orchestration flow was shaped the way it
+                was.
+              </p>
+            </div>
+            <div class="case-card">
+              <h3>What I’d Improve Next</h3>
+              <p>
+                Add route-context memory, confidence scoring for prompts,
+                stronger failure-state handling, and telemetry for user testing.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section case-study-section" id="flourish-case-study">
+          <div class="section-heading">
+            <p class="eyebrow">Case Study</p>
+            <h2>Flourish: reducing donation friction without losing clarity.</h2>
+          </div>
+
+          <div class="case-study-grid">
+            <div class="case-card">
+              <h3>Overview</h3>
+              <p>
+                Flourish turns a grocery store visit into an immediate act of
+                community impact through a QR-triggered App Clip and a shared
+                coordinator dashboard.
+              </p>
+            </div>
+            <div class="case-card">
+              <h3>Constraints</h3>
+              <p>
+                The interaction has to fit App Clip limitations, stay under 30
+                seconds, and keep donor-side and operations-side state aligned.
+              </p>
+            </div>
+            <div class="case-card">
+              <h3>Engineering Decisions</h3>
+              <p>
+                Explain why the App Clip was the right entry point, how shared
+                data was modeled, and what logic kept both sides consistent in
+                real time.
+              </p>
+            </div>
+            <div class="case-card">
+              <h3>What I’d Improve Next</h3>
+              <p>
+                Add stronger funnel analytics, retry paths, coordinator alerts,
+                event observability, and A/B testing around conversion flow.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="thinking">
+          <div class="section-heading">
+            <p class="eyebrow">Engineering Thinking</p>
+            <h2>Position the degree as an advantage, not an asterisk.</h2>
+          </div>
+
+          <div class="thinking-grid">
+            <article class="thinking-card">
+              <h3>Building Under Constraints</h3>
+              <p>
+                I gravitate toward products with hard technical constraints:
+                low-latency interaction, limited session time, real-time
+                updates, or cross-system coordination. Constraints force better
+                engineering decisions.
+              </p>
+            </article>
+            <article class="thinking-card">
+              <h3>Backend-First Product Thinking</h3>
+              <p>
+                Even when I work on product-facing experiences, I think through
+                APIs, system boundaries, state consistency, and how the product
+                behaves under failure.
+              </p>
+            </article>
+            <article class="thinking-card">
+              <h3>Systems Mindset</h3>
+              <p>
+                My Automation Systems background makes me naturally
+                systems-oriented: I break flows down, understand dependencies,
+                and optimize for reliability in the real environment.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="section footer-section" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Resume and Contact</p>
+          <h2>Make the next step easy.</h2>
+          <p>
+            I’m targeting Software Engineering and Backend internships for
+            Summer 2026. Replace these placeholders with your live links before
+            publishing.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="resume.pdf">Resume</a>
+          <a class="contact-card" href="https://github.com/">GitHub</a>
+          <a class="contact-card" href="https://www.linkedin.com/">LinkedIn</a>
+          <a class="contact-card" href="mailto:mithun@example.com">Email</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
